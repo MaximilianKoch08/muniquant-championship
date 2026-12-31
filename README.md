@@ -54,5 +54,4 @@ The tests use a made-up market. They check every bot against a second, independe
 
 ## About the code
 
-- **AI:** the organisers allowed AI tools, and I used Claude a lot. It wrote most of the analysis and the bot code. I ran the live sessions, sent every result back for analysis and added ideas of my own, such as the volume breakouts of Day 12.
 - **Clean-up:** I tidied up the code after the qualifier. The rules and position sizes are the ones that traded live, but the 14 bots now share one engine. Days 1 to 7 originally ran on the older, slower one.
