@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+# belongs to the organisers or is private
+muniquant_client.py
+prices_hourly.csv
+news.csv
+muniquant_results/
+.env
